@@ -4,6 +4,7 @@ import {
   Shield, Network, HardDrive, Headphones,
   Award, Briefcase, GraduationCap, ChevronRight, X, ZoomIn
 } from "lucide-react";
+import certAzureHandsOn from "../assets/cert-azure-hands-on.jpg";
 import certCcnaFundamentals from "../assets/cert-ccna-fundamentals.jpg";
 import certCiscoPacketTracer from "../assets/cert-cisco-packet-tracer.jpg";
 import certUdemyWebdev from "../assets/cert-udemy-webdev.jpg";
@@ -70,6 +71,17 @@ const SKILL_GROUPS = [
 
 // ── Training & Course Certificates ────────────────────────────
 const CERTIFICATES = [
+  {
+    id: "cert-azure-hands-on",
+    title: "Microsoft Azure: Hands On Training: AZ-900 AZ-104 and AZ-305",
+    issuer: "Udemy",
+    date: "December 2026",
+    type: "Course Completion Certificate",
+    image: certAzureHandsOn,
+    summary:
+      "Completed a 7-hour hands-on Udemy training course covering Microsoft Azure AZ-900, AZ-104, and AZ-305 topics.",
+    color: "border-primary/40 text-primary",
+  },
   {
     id: "cert-ccna-fundamentals",
     title: "Learn CCNA 200-301 Network Fundamentals Online",
@@ -159,7 +171,7 @@ const STATS = [
   { value: 2,   suffix: "+", label: "Years Experience" },
   { value: 500, suffix: "+", label: "Campus End Users" },
   { value: 3,   suffix: "",  label: "IT & Support Roles" },
-  { value: 3,   suffix: "",  label: "Course Certificates" },
+  { value: 4,   suffix: "",  label: "Course Certificates" },
 ];
 
 function useCountUp(target, duration = 1200, shouldStart = false) {
@@ -396,7 +408,7 @@ export const About = () => {
           <p className="font-mono text-xs text-muted-foreground mb-6">
             Course completions and technical training — click any card for enlarged details.
           </p>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {CERTIFICATES.map((c) => (
               <button
                 key={c.id}
