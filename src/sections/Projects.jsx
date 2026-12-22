@@ -66,12 +66,12 @@ const PROJECTS = [
     badge: "Personal project",
     title: "Cloud-Hosted Personal Portfolio",
     description:
-      "Personal portfolio website hosted on Azure Static Web Apps.",
-    tags: ["React", "Vite", "Tailwind CSS", "GitHub", "Azure Static Web Apps"],
+      "Personal portfolio website built with React and Vite, deployed automatically via GitHub Actions to GitHub Pages.",
+    tags: ["React", "Vite", "Tailwind CSS", "GitHub Actions", "GitHub Pages"],
     icon: Cloud,
-    scope: "Static web deployment via GitHub & Azure",
+    scope: "Automated CI/CD static hosting on GitHub Pages",
     github: "https://github.com/Ccaparas666/CarmeloCaparas_Portfolio",
-    liveUrl: "",
+    liveUrl: "https://ccaparas666.github.io/CarmeloCaparas_Portfolio/",
   },
 ];
 
